@@ -16,6 +16,16 @@ window.SITE = {
 };
 
 window.CHARACTERS = [
+  { name: "6", image: "image/6_Garment4_Icon_Large_x4.png" },
+  { name: "37", image: "image/37_Garment4_Icon_Large_x4.png"},
+  { name: "Aleph", image: "image/Aleph_Garment2_Icon_Large_x4.png" },
+  { name: "The Twins", image: "image/The Twins - The Twins Garment2 Icon Large_x4.png"},
+  { name: "Yenisei", image: "image/Yenisei - Yenisei Garment1 Icon Large_x4.png" },
+  { name: "Tennant", image: "image/Tennant - Tennant Garment2 Icon Large_x4.png"},
+  { name: "Sweetheart", image: "image/Sweetheart - Sweetheart Garment2 Icon Large_x4.png" },
+  { name: "Sonetto", image: "image/Sonetto - Sonetto Garment1 Icon Large_x4.png" },
+  { name: "Semmelweis", image: "image/Semmelweis - Semmelweis Garment3 Icon Large_x4.png" },
+  { name: "Sentinel", image: "image/Sentinel - Sentinel Garment1 Icon Large_x4.png" },
   { name: "Flutterpage", image: "image/Flutterpage_Garment1_Icon_Large_x4.png" },
   { name: "Getian", image: "image/Getian_Garment1_Icon_Large_x4.png" },
   { name: "Isolde", image: "image/Isolde_Garment1_Icon_Large_x4.png" },
@@ -42,9 +52,18 @@ window.CHARACTERS = [
   { name : "Willow", image : "image/Willow_Garment3_Icon_Large_x4.png"},
   { name : "Voyager", image : "image/Voyager_Garment2_Icon_Large_x4.png"},
   { name : "Tuesday", image : "image/Tuesday_Garment1_Icon_Large_x4.png"}, 
-  { name : "Tooth Fairy", image : "image/Tooth_Fairy_Garment3_Icon_Large_x4.png"},
+  { name : "Tooth Fairy", image : "image/Tooth Fairy - Tooth Fairy Garment1 Icon Large_x4.png"},
   { name : "Argus", image : "image/Argus_Icon_Large_x4.png"},
   { name : "Druvis III", image : "image/Druvis_III_Icon_Large_x4.png"},
-  { name : "Fatutu", image : "image/Fatutu_Icon_Large_x4.png"}
-
+  { name : "Fatutu", image : "image/Fatutu_Icon_Large_x4.png"},
+  { name: "Rubuska", image : "image/Rubuska - Rubuska Icon Large_x4.png"},
+  { name: "Spathodea", image: "image/Spathodea - Spathodea Icon Large_x4.png"},
+  { name: "Sotheby", image: "image/Sotheby - Sotheby Icon Large_x4.png" },
+  { name: "Rhiannon", image: "image/Rhiannon - Rhiannon Garment1 Icon Large_x4.png" },
+  { name: "Regulus", image: "image/Regulus - Regulus Garment3 Icon Large_x4.png" },
+  { name: "Recoleta", image: "image/Recoleta - Recoleta Garment2 Icon Large_x4.png" },
+  { name: "Paper Heron", image: "image/Paper Heron - Paper Heron Icon Large_x4.png" },
+  { name: "Noire", image: "image/Noire - Noire Garment1 Icon Large_x4.png" },
+  { name: "Necrologist", image: "image/Necrologist - Necrologist Garment1 Icon Large_x4.png" },
+  { name : "Nautika", image : "image/Nautika - Nautika Garment1 Icon Large_x4.png"}
 ];
